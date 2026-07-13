@@ -77,7 +77,6 @@ get_levels_and_frequencies <- function(data_list) {
 
 
 data_input = read.csv('C:/databox/Prevalence_estimation/comorbidities/data/comorbidities_data.csv',na.strings = "NA")
-# data_input = read.csv('C:/databox/mci_project/comorbidities/data/comorbidities_data.csv',na.strings = "NA")
 
 
 library(dplyr)
@@ -107,8 +106,6 @@ table(data_input$diagnosed_heart)
 
 # Get levels and frequencies
 result <- get_levels_and_frequencies(data_input[1:10,12:30])
-#result <- get_levels_and_frequencies(data_input[30:100])
-#result <- get_levels_and_frequencies(data_input[100:322])
 # Print result to console
 print(result)
 View(result)
